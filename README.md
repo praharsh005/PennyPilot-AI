@@ -8,7 +8,6 @@ PennyPilot AI is a full-stack personal-finance app: a polished Android client ba
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-0E5C4A)
 
 ---
 
@@ -103,11 +102,10 @@ PennyPilot-AI/
 │   ├── tests/                # unit + integration suites
 │   └── Dockerfile
 ├── docs/
-│   ├── reports/              # engineering, phase and release reports
+│   ├── reports/              # engineering and release reports
 │   └── screenshots/
 ├── docker-compose.yml
-├── CHANGELOG.md
-└── LICENSE
+└── CHANGELOG.md
 ```
 
 ## Getting started
@@ -267,14 +265,7 @@ Current suite: **239 backend tests** and **119 Android JVM tests**, all passing.
 
 - [Engineering report](docs/reports/ENGINEERING_REPORT.md)
 - [Release readiness review](docs/reports/RELEASE_READINESS_REPORT.md)
-- [Phase 2 completion report](docs/reports/PHASE_2_COMPLETION_REPORT.md)
-- [Phase 3 completion report](docs/reports/PHASE_3_COMPLETION_REPORT.md)
-- [Phase 3 verification report](docs/reports/PHASE_3_VERIFICATION_REPORT.md)
 - [Changelog](CHANGELOG.md)
-
-## License
-
-MIT — see [LICENSE](LICENSE).
 
 ---
 

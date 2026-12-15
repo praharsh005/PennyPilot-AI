@@ -12,7 +12,7 @@ Generated: 2026-08-06 · Status: **Phases 1 + 1.5 + 2 + 3 COMPLETE**
 
 | # | Feature | Status | Verification |
 |---|---------|--------|--------------|
-| 1 | GitHub repo scaffolding (structure, .gitignore, README, LICENSE) | ✅ | File audit |
+| 1 | GitHub repo scaffolding (structure, .gitignore, README) | ✅ | File audit |
 | 2 | Backend project initialization (FastAPI, layered architecture) | ✅ | Compile + boot |
 | 3 | PostgreSQL + Docker Compose (db + backend), Alembic migrations | ✅ | `docker compose up` + live API |
 | 4 | JWT authentication (register, login, refresh rotation, me) | ✅ | 15 integration tests |
@@ -49,7 +49,7 @@ API (routers, deps)  →  Services (business logic)  →  Repositories (persiste
 
 ```
 PennyPilot-AI/
-├── .gitignore / README.md / LICENSE / docker-compose.yml
+├── .gitignore / README.md / docker-compose.yml
 ├── backend/
 │   ├── app/
 │   │   ├── api/            # v1/ (auth, statements, transactions, health) + deps.py

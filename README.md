@@ -269,4 +269,4 @@ Current suite: **239 backend tests** and **119 Android JVM tests**, all passing.
 
 ---
 
-Built as a B.Tech final-year major project. If PennyPilot helped you think about your money more clearly, a star is appreciated.
+If PennyPilot helped you think about your money more clearly, a star is appreciated.

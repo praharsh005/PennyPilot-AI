@@ -246,6 +246,8 @@ cd android
 
 Backend tests run against an isolated SQLite database and exercise auth, parsing, categorization, budgets, insights, risk and recommendations. Android tests cover view models, repositories, formatting and offline queue behaviour.
 
+Current suite: **239 backend tests** and **119 Android JVM tests**, all passing.
+
 ## Security & privacy
 
 - Passwords are hashed with BCrypt; access tokens are short-lived and refresh tokens rotate on every use.

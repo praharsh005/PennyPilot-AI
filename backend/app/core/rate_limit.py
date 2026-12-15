@@ -3,8 +3,7 @@
 Each dependency instance tracks request timestamps per client key (client IP,
 honoring X-Forwarded-For when present) and rejects requests over a per-minute
 quota.  The limiter is intentionally single-process; multi-worker deployments
-should move this to Redis or a similar shared store (documented in
-docs/reports/RELEASE_READINESS_REPORT.md).
+should move this to Redis or a similar shared store.
 """
 from __future__ import annotations
 

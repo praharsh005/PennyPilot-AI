@@ -102,7 +102,7 @@ PennyPilot-AI/
 │   ├── tests/                # unit + integration suites
 │   └── Dockerfile
 ├── docs/
-│   ├── reports/              # engineering and release reports
+│   ├── reports/              # engineering report
 │   └── screenshots/
 ├── docker-compose.yml
 └── CHANGELOG.md
@@ -264,7 +264,6 @@ Current suite: **239 backend tests** and **119 Android JVM tests**, all passing.
 ## Documentation
 
 - [Engineering report](docs/reports/ENGINEERING_REPORT.md)
-- [Release readiness review](docs/reports/RELEASE_READINESS_REPORT.md)
 - [Changelog](CHANGELOG.md)
 
 ---

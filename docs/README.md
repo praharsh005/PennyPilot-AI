@@ -7,7 +7,6 @@ Deep-dive material for PennyPilot AI. The [root README](../README.md) is the pla
 | Document | Contents |
 |---|---|
 | [Engineering report](reports/ENGINEERING_REPORT.md) | Architecture, data model, API design, phase-by-phase decisions and engineering audit |
-| [Release readiness review](reports/RELEASE_READINESS_REPORT.md) | Build gates, UAT results, risk register and Go/No-Go decision |
 
 ## Screenshots
 

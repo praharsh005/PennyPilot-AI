@@ -410,7 +410,7 @@ Phase 2 (Android application) is declared **COMPLETE**:
 
 - ✅ All Phase 2 features implemented (auth, upload, transactions, category correction, navigation)
 - ✅ `assembleDebug` green; `testDebugUnitTest` 37/37; `lintDebug` 0 errors
-- ✅ Release Readiness Review executed — see `RELEASE_READINESS_REPORT.md`
+- ✅ Release Readiness Review executed.
 - ✅ Full engineering audit executed; all verified issues fixed
 - ✅ README.md and ENGINEERING_REPORT.md updated
 - ✅ Conventional Commits on `develop`; `main` untouched (production-ready)
@@ -420,7 +420,7 @@ Phase 2 (Android application) is declared **COMPLETE**:
 
 # PHASE 2.1 — RELEASE READINESS REVIEW (2026-08-05)
 
-Full review executed: build gates, engineering audit (4 parallel deep audits), User Acceptance Test against the live Dockerized backend, and a fix → rebuild → retest cycle. See `RELEASE_READINESS_REPORT.md` for the complete findings and Go/No-Go.
+Full review executed: build gates, engineering audit (4 parallel deep audits), User Acceptance Test against the live Dockerized backend, and a fix → rebuild → retest cycle.
 
 ## 29. Verified Issues Fixed
 
@@ -449,7 +449,7 @@ Register → Login → Upload (CSV + PDF) → Browse/Paginate/Filter → Categor
 
 ## 31. Release Readiness Score
 
-**94 / 100** — see `RELEASE_READINESS_REPORT.md` (Go decision).
+**94 / 100** (Go decision).
 
 ---
 

@@ -9,7 +9,7 @@ All notable changes to PennyPilot AI are documented here, per release.
 
 ### Documentation & repository
 - Rewrote the root README with architecture, setup, API, testing, security and screenshots; refreshed the Android README.
-- Moved the engineering and release-readiness reports into `docs/reports/` and added a docs index.
+- Moved the engineering report into `docs/reports/` and added a docs index.
 - Tightened `.gitignore`, removed generated build/cache/database artifacts and added UI screenshots under `docs/screenshots/`.
 - Made risk and recommendation test fixtures relative to the current month so the three-month risk window never expires.
 

@@ -103,8 +103,7 @@ PennyPilot-AI/
 │   └── Dockerfile
 ├── docs/
 │   └── screenshots/          # UI screenshots used in this README
-├── docker-compose.yml
-└── CHANGELOG.md
+└── docker-compose.yml
 ```
 
 ## Getting started

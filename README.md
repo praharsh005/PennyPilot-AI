@@ -102,8 +102,7 @@ PennyPilot-AI/
 │   ├── tests/                # unit + integration suites
 │   └── Dockerfile
 ├── docs/
-│   ├── reports/              # engineering report
-│   └── screenshots/
+│   └── screenshots/          # UI screenshots used in this README
 ├── docker-compose.yml
 └── CHANGELOG.md
 ```

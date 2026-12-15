@@ -1,0 +1,81 @@
+# ============================================================
+# PennyPilot AI - .gitignore
+# ============================================================
+
+# ---------- Secrets & environment ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+keystore.properties
+*.jks
+*.keystore
+
+# ---------- Python / backend ----------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+*.egg
+dist/
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# ---------- Databases & runtime data ----------
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+pgdata/
+storage/
+uploads/
+tmp/
+logs/
+*.log
+*.log.*
+
+# ---------- ML artifacts ----------
+*.joblib
+.model_cache/
+
+# ---------- Generated test fixtures ----------
+backend/tests/fixtures/sample_statement.pdf
+backend/tests/fixtures/sample_statement_multiline.pdf
+
+# ---------- Android / Gradle ----------
+.gradle/
+.kotlin/
+build/
+captures/
+.cxx/
+.externalNativeBuild/
+local.properties
+*.apk
+*.aab
+*.hprof
+android/app/release/
+
+# ---------- IDEs / editors / OS ----------
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---------- Docker ----------
+docker-compose.override.yml

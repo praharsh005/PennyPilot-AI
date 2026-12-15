@@ -261,11 +261,6 @@ Current suite: **239 backend tests** and **119 Android JVM tests**, all passing.
 - Release signing and the production API URL must be supplied by the operator.
 - Market quotes use a public data source and are informational, not investment advice.
 
-## Documentation
-
-- [Engineering report](docs/reports/ENGINEERING_REPORT.md)
-- [Changelog](CHANGELOG.md)
-
 ---
 
 If PennyPilot helped you think about your money more clearly, a star is appreciated.
